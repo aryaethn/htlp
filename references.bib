@@ -1,0 +1,288 @@
+% references.bib
+% HTLP PoC project bibliography.
+% Verify each ePrint number, year, and venue against the source before
+% citing in a formal paper. Repo entries use access-date misc form.
+
+% ---------------------------------------------------------------------------
+% Foundational time-lock puzzles
+% ---------------------------------------------------------------------------
+
+@techreport{RSW1996,
+  author      = {Rivest, Ronald L. and Shamir, Adi and Wagner, David A.},
+  title       = {Time-lock Puzzles and Timed-release Crypto},
+  institution = {Massachusetts Institute of Technology},
+  year        = {1996},
+  type        = {Technical Report},
+  number      = {MIT/LCS/TR-684},
+  note        = {\url{https://people.csail.mit.edu/rivest/pubs/RSW96.pdf}}
+}
+
+@inproceedings{MalavoltaThyagarajan2019,
+  author    = {Malavolta, Giulio and Thyagarajan, Sri Aravinda Krishnan},
+  title     = {Homomorphic Time-Lock Puzzles and Applications},
+  booktitle = {Advances in Cryptology -- CRYPTO 2019},
+  series    = {LNCS},
+  volume    = {11692},
+  pages     = {620--649},
+  year      = {2019},
+  publisher = {Springer},
+  note      = {ePrint 2019/635, \url{https://eprint.iacr.org/2019/635}}
+}
+
+@inproceedings{BrakerskiDGM2019,
+  author    = {Brakerski, Zvika and D\"{o}ttling, Nico and Garg, Sanjam and Malavolta, Giulio},
+  title     = {Leveraging Linear Decryption: Rate-1 Fully-Homomorphic Encryption and Time-Lock Puzzles},
+  booktitle = {Theory of Cryptography -- TCC 2019},
+  year      = {2019},
+  note      = {ePrint 2019/720, \url{https://eprint.iacr.org/2019/720}}
+}
+
+% ---------------------------------------------------------------------------
+% Follow-up and adjacent timed primitives
+% ---------------------------------------------------------------------------
+
+@inproceedings{ThyagarajanVTS2020,
+  author    = {Thyagarajan, Sri Aravinda Krishnan and Bhat, Adithya and Malavolta, Giulio and D\"{o}ttling, Nico and Kate, Aniket and Schr\"{o}der, Dominique},
+  title     = {Verifiable Timed Signatures Made Practical},
+  booktitle = {ACM CCS 2020},
+  year      = {2020},
+  note      = {ePrint 2020/1563, \url{https://eprint.iacr.org/2020/1563}}
+}
+
+@inproceedings{ThyagarajanCCA2021,
+  author    = {Thyagarajan, Sri Aravinda Krishnan and Castagnos, Guilhem and Laguillaumie, Fabien and Malavolta, Giulio},
+  title     = {Efficient {CCA} Timed Commitments in Class Groups},
+  booktitle = {ACM CCS 2021},
+  year      = {2021},
+  note      = {ePrint 2021/1272, \url{https://eprint.iacr.org/2021/1272}}
+}
+
+@misc{SrinivasanBatchable2022,
+  author       = {Srinivasan, Shravan and Loss, Julian and Malavolta, Giulio and Nayak, Kartik and Papamanthou, Charalampos and Thyagarajan, Sri Aravinda Krishnan},
+  title        = {Transparent Batchable Time-lock Puzzles and Applications to Byzantine Consensus},
+  howpublished = {Cryptology ePrint Archive, Paper 2022/1421},
+  year         = {2022},
+  note         = {\url{https://eprint.iacr.org/2022/1421}}
+}
+
+@misc{BatchSolving2023,
+  author       = {Dujmovic, Jesko and Garg, Rachit and Malavolta, Giulio},
+  title        = {Time-Lock Puzzles with Efficient Batch Solving},
+  howpublished = {Cryptology ePrint Archive, Paper 2023/1582},
+  year         = {2023},
+  note         = {EUROCRYPT 2024. \url{https://eprint.iacr.org/2023/1582}}
+}
+
+@inproceedings{BurdgesDeFeo2021,
+  author    = {Burdges, Jeffrey and De Feo, Luca},
+  title     = {Delay Encryption},
+  booktitle = {Advances in Cryptology -- EUROCRYPT 2021},
+  year      = {2021},
+  note      = {ePrint 2020/638, \url{https://eprint.iacr.org/2020/638}}
+}
+
+@inproceedings{LiuPracticalHTLP2022,
+  author    = {Liu, Yi and Wang, Qi and Yiu, Siu-Ming},
+  title     = {Towards Practical Homomorphic Time-Lock Puzzles: Applicability and Verifiability},
+  booktitle = {Computer Security -- ESORICS 2022},
+  year      = {2022},
+  note      = {ePrint 2022/730, \url{https://eprint.iacr.org/2022/730}}
+}
+
+@misc{TemporaFusion2024,
+  author       = {Abadi, Aydin},
+  title        = {Tempora-Fusion: Time-Lock Puzzle with Efficient Verifiable Homomorphic Linear Combination},
+  howpublished = {arXiv:2406.15070},
+  year         = {2024},
+  note         = {\url{https://arxiv.org/abs/2406.15070}}
+}
+
+@misc{BlackBoxTimedCommitments2024,
+  author       = {Abusalah, Hamza and others},
+  title        = {Black-Box Timed Commitments from Time-Lock Puzzles},
+  howpublished = {Cryptology ePrint Archive, Paper 2024/1786},
+  year         = {2024},
+  note         = {\url{https://eprint.iacr.org/2024/1786}}
+}
+
+% ---------------------------------------------------------------------------
+% Verifiable Delay Functions
+% ---------------------------------------------------------------------------
+
+@inproceedings{BBBF2018,
+  author    = {Boneh, Dan and Bonneau, Joseph and B\"{u}nz, Benedikt and Fisch, Ben},
+  title     = {Verifiable Delay Functions},
+  booktitle = {Advances in Cryptology -- CRYPTO 2018},
+  year      = {2018},
+  note      = {ePrint 2018/601, \url{https://eprint.iacr.org/2018/601}}
+}
+
+@inproceedings{Wesolowski2019,
+  author    = {Wesolowski, Beno\^{i}t},
+  title     = {Efficient Verifiable Delay Functions},
+  booktitle = {Advances in Cryptology -- EUROCRYPT 2019},
+  year      = {2019},
+  note      = {ePrint 2018/623, \url{https://eprint.iacr.org/2018/623}}
+}
+
+@inproceedings{Pietrzak2019,
+  author    = {Pietrzak, Krzysztof},
+  title     = {Simple Verifiable Delay Functions},
+  booktitle = {ITCS 2019},
+  year      = {2019},
+  note      = {ePrint 2018/627, \url{https://eprint.iacr.org/2018/627}}
+}
+
+% ---------------------------------------------------------------------------
+% Threshold timelock encryption and deployed alternatives
+% ---------------------------------------------------------------------------
+
+@misc{Tlock2023,
+  author       = {Gailly, Nicolas and Melissaris, Kelsey and Romailler, Yolan},
+  title        = {{tlock}: Practical Timelock Encryption from Threshold {BLS}},
+  howpublished = {Cryptology ePrint Archive, Paper 2023/189},
+  year         = {2023},
+  note         = {\url{https://eprint.iacr.org/2023/189}}
+}
+
+@inproceedings{Paillier1999,
+  author    = {Paillier, Pascal},
+  title     = {Public-Key Cryptosystems Based on Composite Degree Residuosity Classes},
+  booktitle = {Advances in Cryptology -- EUROCRYPT 1999},
+  year      = {1999},
+  note      = {LNCS 1592}
+}
+
+% ---------------------------------------------------------------------------
+% Sigma protocols, Fiat-Shamir, and proofs in groups of unknown order
+% ---------------------------------------------------------------------------
+
+@inproceedings{FiatShamir1986,
+  author    = {Fiat, Amos and Shamir, Adi},
+  title     = {How to Prove Yourself: Practical Solutions to Identification and Signature Problems},
+  booktitle = {Advances in Cryptology -- CRYPTO 1986},
+  year      = {1986},
+  note      = {LNCS 263, pages 186--194}
+}
+
+@inproceedings{ChaumPedersen1992,
+  author    = {Chaum, David and Pedersen, Torben P.},
+  title     = {Wallet Databases with Observers},
+  booktitle = {Advances in Cryptology -- CRYPTO 1992},
+  year      = {1992},
+  note      = {LNCS 740, pages 89--105. Source of the equality-of-discrete-logs sigma protocol.}
+}
+
+@inproceedings{CramerDamgardSchoenmakers1994,
+  author    = {Cramer, Ronald and Damg{\aa}rd, Ivan and Schoenmakers, Berry},
+  title     = {Proofs of Partial Knowledge and Simplified Design of Witness Hiding Protocols},
+  booktitle = {Advances in Cryptology -- CRYPTO 1994},
+  year      = {1994},
+  note      = {LNCS 839, pages 174--187. The OR-proof composition.}
+}
+
+@inproceedings{DamgardFujisaki2002,
+  author    = {Damg{\aa}rd, Ivan and Fujisaki, Eiichiro},
+  title     = {A Statistically-Hiding Integer Commitment Scheme Based on Groups with Hidden Order},
+  booktitle = {Advances in Cryptology -- ASIACRYPT 2002},
+  year      = {2002},
+  note      = {LNCS 2501. Knowledge-soundness of sigma protocols in groups of unknown order under strong RSA.}
+}
+
+@inproceedings{BonehNaor2000,
+  author    = {Boneh, Dan and Naor, Moni},
+  title     = {Timed Commitments},
+  booktitle = {Advances in Cryptology -- CRYPTO 2000},
+  year      = {2000},
+  note      = {LNCS 1880, pages 236--254}
+}
+
+% ---------------------------------------------------------------------------
+% Class groups: linearly homomorphic encryption and form arithmetic
+% ---------------------------------------------------------------------------
+
+@inproceedings{CastagnosLaguillaumie2015,
+  author    = {Castagnos, Guilhem and Laguillaumie, Fabien},
+  title     = {Linearly Homomorphic Encryption from {DDH}},
+  booktitle = {Topics in Cryptology -- CT-RSA 2015},
+  year      = {2015},
+  note      = {LNCS 9048. ePrint 2015/047, \url{https://eprint.iacr.org/2015/047}}
+}
+
+@book{Cohen1993,
+  author    = {Cohen, Henri},
+  title     = {A Course in Computational Algebraic Number Theory},
+  series    = {Graduate Texts in Mathematics},
+  volume    = {138},
+  publisher = {Springer},
+  year      = {1993},
+  note      = {Binary quadratic form reduction and composition: Algorithms 5.4.2, 5.4.7, 5.4.8.}
+}
+
+% ---------------------------------------------------------------------------
+% Software / repositories
+% ---------------------------------------------------------------------------
+
+@misc{Cicada2023,
+  author       = {{a16z crypto}},
+  title        = {Cicada: Private On-Chain Voting Using Time-Lock Puzzles},
+  howpublished = {GitHub repository},
+  year         = {2023},
+  note         = {\url{https://github.com/a16z/cicada}}
+}
+
+@misc{HtlpRs,
+  author       = {Noot},
+  title        = {htlp-rs: Linearly Homomorphic Time-Lock Puzzle in Rust},
+  howpublished = {GitHub repository},
+  note         = {\url{https://github.com/noot/htlp}}
+}
+
+@misc{Liblhtlp,
+  author       = {{Verifiable Timed Signatures authors}},
+  title        = {liblhtlp: Linearly Homomorphic Time-Lock Puzzle Library},
+  howpublished = {GitHub repository},
+  note         = {\url{https://github.com/verifiable-timed-signatures/liblhtlp}}
+}
+
+@misc{LiuYiHTLP,
+  author       = {Liu, Yi},
+  title        = {HTLP: Homomorphic Time-Lock Puzzle Schemes},
+  howpublished = {GitHub repository},
+  note         = {\url{https://github.com/liu-yi/HTLP}}
+}
+
+@misc{Chiavdf,
+  author       = {{Chia Network}},
+  title        = {chiavdf: Chia Verifiable Delay Function (class group)},
+  howpublished = {GitHub repository},
+  note         = {\url{https://github.com/Chia-Network/chiavdf}}
+}
+
+@misc{PoaVdf,
+  author       = {{POA Network}},
+  title        = {vdf: Verifiable Delay Function in Rust (class group)},
+  howpublished = {GitHub repository},
+  note         = {\url{https://github.com/poanetwork/vdf}}
+}
+
+@misc{ZenGoClass,
+  author       = {{ZenGo-X}},
+  title        = {class: Class Groups of Imaginary Quadratic Orders in Rust},
+  howpublished = {GitHub repository},
+  note         = {\url{https://github.com/ZenGo-X/class}}
+}
+
+@misc{ShutterNetwork,
+  author       = {{Shutter Network}},
+  title        = {Shutter Network: Threshold-Encrypted Mempool},
+  howpublished = {Project documentation and blog},
+  note         = {\url{https://blog.shutter.network/}}
+}
+
+@misc{Drand,
+  author       = {{drand / League of Entropy}},
+  title        = {drand: A Distributed Randomness Beacon Daemon},
+  howpublished = {Project site},
+  note         = {\url{https://drand.love/}}
+}

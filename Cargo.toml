@@ -1,0 +1,43 @@
+[package]
+name = "htlp"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT OR Apache-2.0"
+description = "Linearly homomorphic time-lock puzzle (Malavolta-Thyagarajan 2019, Section 4.1). Research proof-of-concept, not for production use."
+repository = "https://github.com/aryaethn/htlp"
+readme = "README.md"
+keywords = ["cryptography", "time-lock", "homomorphic", "vdf", "puzzle"]
+categories = ["cryptography"]
+# Keep the published crate to the library, demo, docs, and license. The internal
+# planning and process docs are not part of the artifact.
+exclude = [
+    "00_README.md",
+    "02_ATTACK_PLAN.md",
+    "03_OPEN_QUESTIONS.md",
+    "04_LAB_NOTEBOOK.md",
+    "05_ASSESSMENT.md",
+    "CLAUDE.md",
+    ".gitignore",
+    "**/__pycache__",
+]
+
+[dependencies]
+# GMP-backed bignum. Requires GMP available on the system.
+# On macOS: brew install gmp m4
+rug = "1.24"
+# Cryptographically secure seed material for the RNG.
+getrandom = "0.2"
+# SHA-256 for the Fiat-Shamir challenge in the ballot-validity proof.
+sha2 = "0.10"
+
+[dev-dependencies]
+# add proptest or criterion here when you build out tests and benchmarks
+
+[[bin]]
+name = "htlp-demo"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = true

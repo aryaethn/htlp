@@ -1,0 +1,18 @@
+/target
+Cargo.lock
+__pycache__/
+*.pyc
+
+# Internal planning and process docs: kept locally, excluded from the public PoC.
+# (MATH.md and THREAT_MODEL.md are tracked:
+# the public README and SECURITY.md reference them.)
+/00_README.md
+/02_ATTACK_PLAN.md
+/03_OPEN_QUESTIONS.md
+/04_LAB_NOTEBOOK.md
+/05_ASSESSMENT.md
+/07_GLOSSARY_AND_CHEATSHEET.md
+/CLAUDE.md
+
+# Local Claude Code state, not for the public repo.
+/.claude/
